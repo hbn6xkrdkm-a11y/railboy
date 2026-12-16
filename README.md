@@ -4,7 +4,7 @@ A first-person game about a rail car, a home in the woods and a walled Detroit. 
 
 **Play: https://hbn6xkrdkm-a11y.github.io/railboy/**
 
-Best on a computer with a mouse, keyboard and sound. The first load is about 29 MB. Your save stays in your browser.
+Best on a computer with a mouse, keyboard and sound. It also plays on a phone held sideways, with thumb controls. The first load is about 29 MB. Your save stays in your browser.
 
 This repo holds only the built game.
 
